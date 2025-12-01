@@ -1,0 +1,18 @@
+h2{
+    color: rgb(49, 150, 142, 0.5);
+	text-shadow: 4px 3px 0px #28add2, 9px 8px 0px rgba(0,0,0,0.15);
+}
+
+p{
+    margin-left: 110px;
+}
+
+.p1{
+font-family: 'Courier New', Courier, monospace;
+}
+
+.p2{
+    margin-left: 130px;
+    font-family:Brush Script MT;
+    font-size: 16px;
+}
